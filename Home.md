@@ -1,3 +1,57 @@
+Synopsis:  
+1. Team and Title Details
+- Lists down team members
+- Provide a title
+
+2. Overview of the gameplay
+- Proivde short description (refer to google)
+- Target platform: Windows
+- Visual style: Clean and simple to avoid confusion
+- Audio style: Chill out
+
+3. Game screens and flow
+- intro/splash screen (click to start)
+- main menu (click to play/click options to options screen)
+- options (allow users to adjust volume and graphic)
+- in-game (gameplay)
+- high-score (show results after gameplay)
+- closing-credits (show team info)
+- game screen flow chart (use visio)
+
+
+4. User Interface
+- intro/splash screen (click to start)
+- main menu (click to play/click options to options screen)
+- options (allow users to adjust volume and graphic)
+- in-game (gameplay)
+- high-score (show results after gameplay)
+- closing-credits (show team info)
+
+5. Gameplay
+- Mechanics/Rules
+a. deploy all the ships
+ - the ship must remain in the board and not intersect with each other
+b. start bombarding opponent board
+c. if hit, the turn remains to the hitter.
+d. if every parts of a ship is hit, then the particular ship is destroyed.
+e. Play explosive sound effect when player successfully hit the ship.
+f. Play sinking sound effect when player fails to hit the ship.
+g. A tile can only be bombed once.
+h. 5 types of ships
+(refer to: http://www.battleshiponline.org/how-to-play-battleship.php)
+
+6. Assets
+- 5 types of ships with different length
+- boards
+- background image
+- explosive sound
+- sink sound
+- background sound
+- victory sound
+- defeat sound
+* Remember to push to repo
+
+
 1. Team and Title Details
 **Note who is in your team and the title of the game.**
 
