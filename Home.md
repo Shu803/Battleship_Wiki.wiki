@@ -1,4 +1,4 @@
-1. Team and Title Details
+1. Team and Title Details`<br>`
 Note who is in your team and the title of the game.
 
 2. Overview of the gameplay.
