@@ -54,7 +54,7 @@
 - Play explosive sound effect when player successfully hit the ship.
 
 
-6. Assets
+## 6. Assets
 - 5 types of ships with different length
 - boards
 - background image
