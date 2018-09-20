@@ -1,6 +1,6 @@
 Synopsis:  
 1. Team and Title Details
-Game Title
+### Game Title
 - Battleship
 Team Members
 - Ng Chin Shu
