@@ -1,7 +1,12 @@
 Synopsis:  
 1. Team and Title Details
-- Lists down team members
-- Provide a title
+Game Title
+• Battleship
+Team Members
+• Ng Chin Shu
+• Ng Yi
+• Bong Jin Hong
+
 
 2. Overview of the gameplay
 - Proivde short description (refer to google)
@@ -28,17 +33,26 @@ Synopsis:
 - closing-credits (show team info)
 
 5. Gameplay
-- Mechanics/Rules
-a. deploy all the ships
- - the ship must remain in the board and not intersect with each other
-b. start bombarding opponent board
-c. if hit, the turn remains to the hitter.
-d. if every parts of a ship is hit, then the particular ship is destroyed.
-e. Play explosive sound effect when player successfully hit the ship.
-f. Play sinking sound effect when player fails to hit the ship.
-g. A tile can only be bombed once.
-h. 5 types of ships
-(refer to: http://www.battleshiponline.org/how-to-play-battleship.php)
+How to play?
+• This battleship game is played by a player and an AI who places their battleships on their own 10x10 board. Moves will be declared when the player click on a tile and try to bombard AI’s battleship. If player successfully destroyed the AI’s battleship before AI’s destroy the players battleship, Player win, else player lose.
+
+Legal Moves
+• All the ship must be deployed on the board and not intersect with each other
+• A tile can only be chose once.
+• Moves have to be chose inside the 10x10 board.
+• If the player successfully hit opponent battleship, the player’s turn remain until it miss.
+• The game shall end if one player successfully destroyed all the deployed battleship of its opponent.
+
+Images
+• Image of 5 types of ships (refer to: http://www.battleshiponline.org/how-to-play-battleship.php)
+• Background Image
+• Board Image
+• Win Image
+• Lose Image
+Sounds
+• Play sinking sound effect when player fails to hit the ship.
+• Play explosive sound effect when player successfully hit the ship.
+
 
 6. Assets
 - 5 types of ships with different length
