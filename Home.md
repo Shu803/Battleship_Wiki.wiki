@@ -1,11 +1,11 @@
 Synopsis:  
 1. Team and Title Details
 Game Title
-• Battleship
+- Battleship
 Team Members
-• Ng Chin Shu
-• Ng Yi
-• Bong Jin Hong
+- Ng Chin Shu
+- Ng Yi
+- Bong Jin Hong
 
 
 2. Overview of the gameplay
