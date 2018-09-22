@@ -9,10 +9,9 @@
 
 
 ## 2. Overview of the gameplay
-- Proivde short description (refer to google)
-- Target platform: Windows
-- Visual style: Clean and simple to avoid confusion
-- Audio style: Chill out
+Battleship is a multiplayer guessing game. It is played on a board which represents the sea. In the beginning, both players will strategically arrange their ships’ position throughout the board. The placement of the ships is hidden to the opponent. After completing this step, with one player per turn manner, player tries to hit the concealed ships by selecting the tile on the opponent’s board. If any of the ships are hit, the player can have a consecutive chance to hit again. This step repeats until he/she misses the shot. When all of the ships of one player are shot. The game ends.
+The target platform that our team targeted is Windows. In term of visual style, the game interface should be clean and simple to avoid confusion of players. On the other hand, the team decides to use the sounds that are cartoonish and happy to differentiate our game from others.
+
 
 ## 3. Game screens and flow
 - intro/splash screen (click to start)
