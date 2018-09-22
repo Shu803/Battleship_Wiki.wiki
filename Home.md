@@ -56,14 +56,14 @@ The target platform that our team targeted is Windows. In term of visual style, 
 
 ## 6. Assets
 - 5 types of ships with different length
-- boards
+- game boards
+- score board
 - background image
-- explosive sound
-- sink sound
-- background sound
-- victory sound
-- defeat sound
-* Remember to push to repo
+- explosive sound (when hit the shot)
+- sink sound (when miss the shot)
+- background audio
+- victory sound (audio for winner)
+- defeat sound (audio for loser)
 
 
 1. Team and Title Details
