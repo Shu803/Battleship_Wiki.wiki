@@ -44,7 +44,7 @@ In this screen, three difficulties modes will be presented to player to enable t
 <br/>
 <br/>
 After the player finish choosing the difficulty screen, they will be go to the Setting Up the Ship screen.
-Setting Up the Ship Screen
+- ### Setting Up the Ship Screen
 <br/>
 <br/>
 In this screen, the player will need to place five ships on the game board. After finish placing the ships, they will be direct to the Gameplay screen. 
