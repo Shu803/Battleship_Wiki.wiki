@@ -38,16 +38,21 @@ When user choose:
 - e) Credit -> direct player to credit screen
 - ### Choose Difficulty Screen
 In this screen, three difficulties modes will be presented to player to enable them to choose either one of them. The difficulties modes are easy, medium and hard. The difficulties will determine the level of the AI that the player against within the upcoming game round.
+<br/>
 After the player finish choosing the difficulty screen, they will be go to the Setting Up the Ship screen.
 Setting Up the Ship Screen
+<br/>
 In this screen, the player will need to place five ships on the game board. After finish placing the ships, they will be direct to the Gameplay screen. 
 - ### Gameplay Screen
 This is where the gameplay occurs. In this screen, two board will be placed on the screen. One of the board is for the computer AI, while another board is the player’s. The ships on the AI board will be invisible for player as player will need to guess where the AI ships location are placed. 
+<br/>
 This is a one turn-based game. Therefore, player and AI will be given one turn each round to guess the location of the ship of each other. However, if anyone guess the opponent ship location, then the hitter will be given another turn to guess.
+<br/>
 When the game end, either by player winning or losing, player will be direct to Score Display screen.
 If player choose to quit the game, then player will be direct to Main Menu. 
 - ### Score Display Screen
 This screen will show the player score in the game that has just ended.
+<br/>
 Player has the options to continue to Hall of Fame screen or Main Menu.
 - ### Hall of Fame (Ranking Screen)
 This screen contains all the score that has been achieved by player in previous games.
