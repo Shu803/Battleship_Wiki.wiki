@@ -29,6 +29,7 @@ The target platform that our team targeted is Windows. In term of visual style, 
 After starting the program, the player will be directed to splash screen. In this screen, the player will be prompted to click any button to enter into the main menu.
 - ### Main Menu Screen
 In this screen, there’s few options that the player can choose, which are “Play Game”, “Hall of Fame”, “How to Play?”, “Sound setting”, “Credit”.
+<br/>
 When user choose:
 - a) Play Game -> direct the player to the choose difficulty screen
 - b) Hall of Fame -> direct the player to Hall of Fame screen
