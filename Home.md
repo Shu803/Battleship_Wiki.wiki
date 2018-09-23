@@ -44,9 +44,7 @@ In this screen, three difficulties modes will be presented to player to enable t
 <br/>
 <br/>
 After the player finish choosing the difficulty screen, they will be go to the Setting Up the Ship screen.
-- ### Setting Up the Ship Screen
-<br/>
-<br/>
+- ### Setting Up the Ship
 In this screen, the player will need to place five ships on the game board. After finish placing the ships, they will be direct to the Gameplay screen. 
 - ### Gameplay Screen
 This is where the gameplay occurs. In this screen, two board will be placed on the screen. One of the board is for the computer AI, while another board is the player’s. The ships on the AI board will be invisible for player as player will need to guess where the AI ships location are placed. 
