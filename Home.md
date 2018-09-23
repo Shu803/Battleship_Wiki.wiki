@@ -23,7 +23,7 @@ The target platform that our team targeted is Windows. In term of visual style, 
 - closing-credits (show team info)
 - game screen flow chart (use visio)
 ### Game Screen Flow Chart
-
+https://user-images.githubusercontent.com/18653633/45923737-c634ae00-bf20-11e8-9425-cd5057fb2b15.png
 
 
 ## 4. User Interface
