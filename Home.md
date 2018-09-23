@@ -22,6 +22,8 @@ The target platform that our team targeted is Windows. In term of visual style, 
 - high-score (show results after gameplay)
 - closing-credits (show team info)
 - game screen flow chart (use visio)
+### Game Screen Flow Chart
+
 
 
 ## 4. User Interface
