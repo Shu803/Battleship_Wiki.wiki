@@ -24,7 +24,7 @@ The target platform that our team targeted is Windows. In term of visual style, 
 - game screen flow chart (use visio)
 ### Game Screen Flow Chart
 
-https://github.com/Shu803/Battleship_Wiki/issues/2#issue-362909098
+![game screen flow chart](https://user-images.githubusercontent.com/18653633/45923737-c634ae00-bf20-11e8-9425-cd5057fb2b15.png)
 
 ## 4. User Interface
 - ### Splash Screen
