@@ -35,7 +35,7 @@ b)	Hall of Fame -> direct the player to Hall of Fame screen
 c)	How to Play? -> direct the player to How to Play? Screen
 d)	Sound Setting -> direct player to sound screen
 e)	Credit -> direct player to credit screen
-- ###Choose Difficulty Screen
+- ### Choose Difficulty Screen
 In this screen, three difficulties modes will be presented to player to enable them to choose either one of them. The difficulties modes are easy, medium and hard. The difficulties will determine the level of the AI that the player against within the upcoming game round.
 After the player finish choosing the difficulty screen, they will be go to the Setting Up the Ship screen.
 Setting Up the Ship Screen
@@ -45,19 +45,17 @@ This is where the gameplay occurs. In this screen, two board will be placed on t
 This is a one turn-based game. Therefore, player and AI will be given one turn each round to guess the location of the ship of each other. However, if anyone guess the opponent ship location, then the hitter will be given another turn to guess.
 When the game end, either by player winning or losing, player will be direct to Score Display screen.
 If player choose to quit the game, then player will be direct to Main Menu. 
-- ###Score Display Screen
+- ### Score Display Screen
 This screen will show the player score in the game that has just ended.
 Player has the options to continue to Hall of Fame screen or Main Menu.
-- ###Hall of Fame (Ranking Screen)
+- ### Hall of Fame (Ranking Screen)
 This screen contains all the score that has been achieved by player in previous games.
-- ###How to Play? Screen
+- ### How to Play? Screen
 This screen contains the tutorial on how to play this battleship game.
-- ###Sound (settings) Screen
+- ### Sound (settings) Screen
 This screen allows the player to adjust the sound volume of the game.
-- ###Credit Screen
+- ### Credit Screen
 This screen will display the creators and contributors in the making of this battleship game.
-
-
 
 ## 5. Gameplay
 ### How to play?
