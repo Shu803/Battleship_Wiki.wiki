@@ -30,11 +30,11 @@ After starting the program, the player will be directed to splash screen. In thi
 - ### Main Menu Screen
 In this screen, there’s few options that the player can choose, which are “Play Game”, “Hall of Fame”, “How to Play?”, “Sound setting”, “Credit”.
 When user choose:
-a)	Play Game -> direct the player to the choose difficulty screen
-b)	Hall of Fame -> direct the player to Hall of Fame screen
-c)	How to Play? -> direct the player to How to Play? Screen
-d)	Sound Setting -> direct player to sound screen
-e)	Credit -> direct player to credit screen
+a)Play Game -> direct the player to the choose difficulty screen
+b)Hall of Fame -> direct the player to Hall of Fame screen
+c)How to Play? -> direct the player to How to Play? Screen
+d)Sound Setting -> direct player to sound screen
+e)Credit -> direct player to credit screen
 - ### Choose Difficulty Screen
 In this screen, three difficulties modes will be presented to player to enable them to choose either one of them. The difficulties modes are easy, medium and hard. The difficulties will determine the level of the AI that the player against within the upcoming game round.
 After the player finish choosing the difficulty screen, they will be go to the Setting Up the Ship screen.
