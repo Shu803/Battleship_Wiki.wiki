@@ -23,6 +23,12 @@ The target platform that our team targeted is Windows. In term of visual style, 
 ![sound settings screen](https://user-images.githubusercontent.com/18653633/45966318-58da6780-c05d-11e8-8b4f-42bb87d9c42d.PNG)
 - in-game (gameplay)
 ![gameplay screen](https://user-images.githubusercontent.com/18653633/45966303-51b35980-c05d-11e8-9e10-88761fde0f6b.PNG)
+- How to play?
+![how to play](https://user-images.githubusercontent.com/18653633/45966307-537d1d00-c05d-11e8-849e-86652fea71e2.PNG)
+- Placing Ship screen
+![placing ship screen](https://user-images.githubusercontent.com/18653633/45966315-58da6780-c05d-11e8-9d03-dda61b40dc44.PNG)
+- Selecting difficulties screen
+![selecting difficulties screen](https://user-images.githubusercontent.com/18653633/45966316-58da6780-c05d-11e8-92e3-1cdcbd125228.PNG)
 - high-score (show results after gameplay)
 ![hall of famr](https://user-images.githubusercontent.com/18653633/45966304-52e48680-c05d-11e8-9c93-ab73390a2e1f.PNG)
 - closing-credits (show team info)
