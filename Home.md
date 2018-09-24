@@ -26,7 +26,7 @@ The target platform that our team targeted is Windows. In term of visual style, 
 - high-score (show results after gameplay)
 ![hall of famr](https://user-images.githubusercontent.com/18653633/45966304-52e48680-c05d-11e8-9c93-ab73390a2e1f.PNG)
 - closing-credits (show team info)
-![credit screen](https://user-images.githubusercontent.com/18653633/45966299-50822c80-c05d-11e8-91ee-7fd7d3e029e0.
+![credit screen](https://user-images.githubusercontent.com/18653633/45966299-50822c80-c05d-11e8-91ee-7fd7d3e029e0.PNG)
 ### Game Screen Flow Chart
 
 ![game screen flow chart](https://user-images.githubusercontent.com/18653633/45923737-c634ae00-bf20-11e8-9425-cd5057fb2b15.png)
