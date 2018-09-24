@@ -16,12 +16,17 @@ The target platform that our team targeted is Windows. In term of visual style, 
 
 ## 3. Game screens and flow
 - intro/splash screen (click to start)
+![splash screen](https://user-images.githubusercontent.com/18653633/45966313-5841d100-c05d-11e8-81ce-5afe14f4e1f1.PNG)
 - main menu (click to play/click options to options screen)
-- options (allow users to adjust volume and graphic)
+![main menu screen](https://user-images.githubusercontent.com/18653633/45966314-5841d100-c05d-11e8-8a68-7128af731670.jpg)
+- sound settings (allow users to adjust volume)
+![sound settings screen](https://user-images.githubusercontent.com/18653633/45966318-58da6780-c05d-11e8-8b4f-42bb87d9c42d.PNG)
 - in-game (gameplay)
+![gameplay screen](https://user-images.githubusercontent.com/18653633/45966303-51b35980-c05d-11e8-9e10-88761fde0f6b.PNG)
 - high-score (show results after gameplay)
+![hall of famr](https://user-images.githubusercontent.com/18653633/45966304-52e48680-c05d-11e8-9c93-ab73390a2e1f.PNG)
 - closing-credits (show team info)
-- game screen flow chart (use visio)
+![credit screen](https://user-images.githubusercontent.com/18653633/45966299-50822c80-c05d-11e8-91ee-7fd7d3e029e0.
 ### Game Screen Flow Chart
 
 ![game screen flow chart](https://user-images.githubusercontent.com/18653633/45923737-c634ae00-bf20-11e8-9425-cd5057fb2b15.png)
