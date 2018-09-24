@@ -20,13 +20,13 @@ The target platform that our team targeted is Windows. In term of visual style, 
 - main menu (click to play/click options to options screen)<br/>
 ![main menu screen](https://user-images.githubusercontent.com/18653633/45966314-5841d100-c05d-11e8-8a68-7128af731670.jpg)
 - sound settings (allow users to adjust volume)<br/>
+![sound settings screen](https://user-images.githubusercontent.com/18653633/45966318-58da6780-c05d-11e8-8b4f-42bb87d9c42d.PNG)
 - Selecting difficulties screen<br/>
 ![selecting difficulties screen](https://user-images.githubusercontent.com/18653633/45966316-58da6780-c05d-11e8-92e3-1cdcbd125228.PNG)
 - How to play?<br/>
 ![how to play](https://user-images.githubusercontent.com/18653633/45966307-537d1d00-c05d-11e8-849e-86652fea71e2.PNG)
 - Placing Ship screen<br/>
 ![placing ship screen](https://user-images.githubusercontent.com/18653633/45966315-58da6780-c05d-11e8-9d03-dda61b40dc44.PNG)
-![sound settings screen](https://user-images.githubusercontent.com/18653633/45966318-58da6780-c05d-11e8-8b4f-42bb87d9c42d.PNG)
 - in-game (gameplay)<br/>
 ![gameplay screen](https://user-images.githubusercontent.com/18653633/45966303-51b35980-c05d-11e8-9e10-88761fde0f6b.PNG)
 - high-score (show results after gameplay)<br/>
